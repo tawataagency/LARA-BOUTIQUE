@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F4F1EC"/>
+  <ellipse cx="300" cy="512" rx="145" ry="18" fill="#DED7CB" opacity="0.55"/>
+  <!-- Minimalist Crewneck Dors Sweatshirt -->
+  <path d="M225 142 C248 168 352 168 375 142 L432 178 L496 346 L432 372 L396 276 L396 474 C396 483 389 490 380 490 L220 490 C211 490 204 483 204 474 L204 276 L168 372 L104 346 L168 178 Z" fill="#A89079" stroke="#856E59" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Ribbed neckline -->
+  <path d="M226 142 C252 174 348 174 374 142 C360 124 240 124 226 142 Z" fill="#8C7560"/>
+  <path d="M236 143 C258 166 342 166 364 143" stroke="#C5B19D" stroke-width="2" stroke-linecap="round"/>
+  <!-- Soft fabric highlights & drape folds -->
+  <path d="M204 276 L204 468" stroke="#967E68" stroke-width="2" opacity="0.5"/>
+  <path d="M396 276 L396 468" stroke="#7A6450" stroke-width="2" opacity="0.45"/>
+  <path d="M242 230 C252 310 246 390 250 455" stroke="#BBA58F" stroke-width="5" stroke-linecap="round" opacity="0.32"/>
+  <path d="M352 245 C342 325 346 395 342 455" stroke="#7A6450" stroke-width="4" stroke-linecap="round" opacity="0.22"/>
+  <!-- Subtle triangular neck gusset -->
+  <path d="M286 168 L314 168 L300 189 Z" fill="#947C66" stroke="#7F6954" stroke-width="1.5"/>
+  <!-- Ribbed cuffs -->
+  <path d="M104 346 L168 372 L159 396 L95 370 Z" fill="#8F7862" stroke="#7A6450" stroke-width="2"/>
+  <path d="M496 346 L432 372 L441 396 L505 370 Z" fill="#8F7862" stroke="#7A6450" stroke-width="2"/>
+  <!-- Ribbed hem -->
+  <rect x="204" y="458" width="192" height="32" rx="6" fill="#8F7862" stroke="#7A6450" stroke-width="2"/>
+  <path d="M220 458V490 M236 458V490 M252 458V490 M268 458V490 M284 458V490 M300 458V490 M316 458V490 M332 458V490 M348 458V490 M364 458V490 M380 458V490" stroke="#A89079" stroke-width="1.4" opacity="0.5"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F4F1EC"/>
+  <ellipse cx="300" cy="512" rx="140" ry="17" fill="#DED7CB" opacity="0.55"/>
+  <!-- Mock-neck Ribbed Seasonal Sweater -->
+  <path d="M250 112 L350 112 L354 156 L426 184 L488 360 L426 382 L392 276 L392 472 C392 480 385 486 377 486 L223 486 C215 486 208 480 208 472 L208 276 L174 382 L112 360 L174 184 L246 156 Z" fill="#EFEAE2" stroke="#CEC4B6" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Ribbed Mock Neck -->
+  <rect x="250" y="108" width="100" height="48" rx="10" fill="#E5DDD1" stroke="#C6BBAE" stroke-width="2"/>
+  <path d="M266 108V156 M282 108V156 M300 108V156 M318 108V156 M334 108V156" stroke="#CFC5B7" stroke-width="1.8"/>
+  <!-- Delicate cable knit center pattern -->
+  <path d="M268 182 C254 205 282 228 268 252 C254 276 282 300 268 324 C254 348 282 372 268 396 C254 420 282 444 268 462" stroke="#D5CBBB" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M300 182 C314 205 286 228 300 252 C314 276 286 300 300 324 C314 348 286 372 300 396 C314 420 286 444 300 462" stroke="#D5CBBB" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M332 182 C318 205 346 228 332 252 C318 276 346 300 332 324 C318 348 346 372 332 396 C318 420 346 444 332 462" stroke="#D5CBBB" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- Ribbed cuffs & bottom hem -->
+  <path d="M112 360 L174 382 L166 406 L104 384 Z" fill="#E3DBD0" stroke="#C6BBAE" stroke-width="2"/>
+  <path d="M488 360 L426 382 L434 406 L496 384 Z" fill="#E3DBD0" stroke="#C6BBAE" stroke-width="2"/>
+  <rect x="208" y="458" width="184" height="28" rx="6" fill="#E3DBD0" stroke="#C6BBAE" stroke-width="2"/>
+</svg>

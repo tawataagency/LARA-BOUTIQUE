@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F4F1EC"/>
+  <ellipse cx="300" cy="508" rx="132" ry="16" fill="#DED7CB" opacity="0.55"/>
+  <!-- Quilted Minimal Puffer Vest -->
+  <path d="M236 122 L364 122 L408 164 C402 222 406 270 426 296 L418 468 C418 478 410 486 400 486 L200 486 C190 486 182 478 182 468 L174 296 C194 270 198 222 192 164 Z" fill="#3B3D40" stroke="#232528" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- High stand collar -->
+  <rect x="236" y="106" width="128" height="44" rx="10" fill="#2E3033" stroke="#1E2022" stroke-width="2"/>
+  <!-- Quilted horizontal baffles -->
+  <path d="M192 224 H408 M180 296 H420 M182 362 H418 M182 424 H418" stroke="#53565A" stroke-width="2.4" opacity="0.65"/>
+  <!-- Center matte zip/snap placket -->
+  <rect x="292" y="150" width="16" height="336" fill="#292B2E"/>
+  <circle cx="300" cy="186" r="4" fill="#B99A6B"/>
+  <circle cx="300" cy="256" r="4" fill="#B99A6B"/>
+  <circle cx="300" cy="326" r="4" fill="#B99A6B"/>
+  <circle cx="300" cy="396" r="4" fill="#B99A6B"/>
+  <circle cx="300" cy="458" r="4" fill="#B99A6B"/>
+  <!-- Angled side welt pockets -->
+  <path d="M214 388 L236 436" stroke="#5A5D62" stroke-width="4" stroke-linecap="round"/>
+  <path d="M386 388 L364 436" stroke="#5A5D62" stroke-width="4" stroke-linecap="round"/>
+</svg>

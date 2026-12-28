@@ -1,0 +1,8 @@
+{
+  "name": "لارا بوتیک",
+  "description": "پیش‌نمایش فروشگاه اینترنتی لارا بوتیک — فروش حضوری و آنلاین انواع پوشاک زنانه و دخترانه",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

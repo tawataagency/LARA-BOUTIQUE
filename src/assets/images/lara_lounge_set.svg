@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F4F1EC"/>
+  <ellipse cx="300" cy="520" rx="165" ry="18" fill="#DED7CB" opacity="0.55"/>
+  <!-- Top Relaxed Knit Tunic -->
+  <path d="M168 106 C192 126 248 126 272 106 L316 132 L348 256 L306 270 L288 205 L288 318 C288 325 282 330 275 330 L165 330 C158 330 152 325 152 318 L152 205 L134 270 L92 256 L124 132 Z" fill="#D5C6B4" stroke="#B4A18B" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M169 106 C194 132 246 132 271 106 C254 95 186 95 169 106 Z" fill="#BFA992"/>
+  <path d="M180 148 V324 M200 148 V324 M220 148 V324 M240 148 V324 M260 148 V324" stroke="#C4B29D" stroke-width="1.5" opacity="0.6"/>
+  <rect x="152" y="308" width="136" height="22" rx="4" fill="#C4B29D"/>
+  <!-- Matching Wide Lounge Pants -->
+  <path d="M312 184 L484 184 L506 492 C506 498 501 502 495 502 L422 502 C416 502 411 498 410 492 L398 298 L386 492 C385 498 380 502 374 502 L301 502 C295 502 290 498 290 492 Z" fill="#C9B7A2" stroke="#A6937E" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Elastic waistband & drawstring -->
+  <rect x="312" y="184" width="172" height="30" rx="6" fill="#B8A48D" stroke="#9B8771" stroke-width="2"/>
+  <path d="M398 198 C386 226 382 244 378 264" stroke="#F4F1EC" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M398 198 C410 226 414 244 418 264" stroke="#F4F1EC" stroke-width="2.8" stroke-linecap="round"/>
+  <!-- Soft vertical knit ribs on pants -->
+  <path d="M332 218 V496 M358 218 V496 M438 218 V496 M464 218 V496" stroke="#B6A28C" stroke-width="1.5" opacity="0.55"/>
+</svg>
